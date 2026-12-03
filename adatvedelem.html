@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="img/favicon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adatkezelési tájékoztató | goneforatakoyaki</title>
+<link rel="canonical" href="https://goneforatakoyaki.hu/adatvedelem.html">
+<meta name="author" content="goneforatakoyaki">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Adatkezelési tájékoztató">
+<meta property="og:description" content="A goneforatakoyaki.hu adatkezelési tájékoztatója: hírlevél, vásárlás, kapcsolat.">
+<meta property="og:url" content="https://goneforatakoyaki.hu/adatvedelem.html">
+<meta property="og:image" content="https://goneforatakoyaki.hu/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="A goneforatakoyaki.hu adatkezelési tájékoztatója: hírlevél, vásárlás, kapcsolat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..900,0..100,0..1&family=Baloo+2:wght@700;800&family=Noto+Sans+JP:wght@700;900&family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* Same brand as the homepage: cream paper, hanko red, ink; Fraunces titles, Baloo 2 accents, Nunito body, Noto Sans JP for Japanese. Simple style: no shadows, thin borders with a darker bottom edge. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf5e9,#1c1512);--paper:light-dark(#fffdf7,#262019);--ink:light-dark(#2a1d17,#f5ecdc);
+--soft:light-dark(#6e5b4e,#c9b9a6);--red:light-dark(#c8102e,#ff5a6e);--redbg:light-dark(#c8102e,#9e1428);
+--line:light-dark(#ead9c2,#3e332a);--edge:light-dark(#e2cfb4,#120d0a);--rededge:light-dark(#8f0b20,#6e0d1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Nunito,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--red)}
+header{position:sticky;top:0;z-index:5;background:var(--redbg);color:#fff}
+header::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:radial-gradient(circle at 12px 0,var(--redbg) 11.5px,transparent 12px) 0 0/24px 12px repeat-x;pointer-events:none}
+header .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Baloo 2",Nunito,sans-serif;font-weight:800;font-size:22px}
+.logo svg{width:34px;height:34px}
+header nav a{color:#fff;text-decoration:none;font-weight:700;margin-left:18px}
+.jp,.ja{font-family:"Noto Sans JP",sans-serif;font-weight:700}
+article{max-width:760px;margin:0 auto;padding:56px max(5vw,16px) 40px}
+.crumb{font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:14px;background:#ffd3dc;color:#2a1d17;border-radius:99px;padding:2px 14px;margin:14px 0 6px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(34px,5.5vw,52px);font-weight:900;margin:6px 0 14px}
+h2{font-size:clamp(26px,3.6vw,34px);font-weight:900;margin:48px 0 12px}
+h3{font-size:22px;font-weight:700;margin:28px 0 8px}
+.lead{font-size:20px;color:var(--soft)}
+.meta{font-size:15px;color:var(--soft);margin-bottom:28px}
+.box{background:var(--paper);border:1.5px solid var(--line);border-bottom:5px solid var(--edge);border-radius:20px;padding:20px 24px;margin:24px 0}
+.box.red{background:var(--redbg);color:#fff;border-color:var(--redbg);border-bottom-color:var(--rededge)}
+.box.red a{color:#fff}
+.kana-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.kana{background:var(--paper);border:1.5px solid var(--line);border-bottom:5px solid var(--edge);border-radius:20px;padding:18px;text-align:center}
+.kana .big{font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:52px;line-height:1.1;color:var(--red)}
+.kana b{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:20px;display:block}
+.kana span{font-size:16px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:17px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1.5px solid var(--line);vertical-align:top}
+th{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:16px;color:var(--soft)}
+td.ja{font-size:22px;color:var(--red);white-space:nowrap}
+.scroll{overflow-x:auto}
+ul,ol{padding-left:22px}li{margin:6px 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:#fff;color:var(--red);font-family:"Baloo 2",sans-serif;font-weight:800;font-size:17px;text-decoration:none;border-bottom:4px solid #e9c9cf;margin-top:8px}
+.btn:focus-visible,a:focus-visible{outline:3px solid #8fe0c8;outline-offset:3px}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:30px 16px}
+@media(max-width:600px){header nav a{margin-left:12px;font-size:15px}.kana-row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>.box.red a.btn{color:#C8102E;text-decoration:none}</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="logo" href="index.html"><img src="img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
+  <nav><a href="index.html#bolt">Bolt</a><a href="index.html#blog">Blog</a><a href="index.html#hirlevel">Ingyenes PDF</a></nav>
+</div></header>
+
+<article>
+  <div class="crumb"><a href="index.html">Kezdőlap</a></div>
+  <h1>Adatkezelési tájékoztató</h1>
+  <p class="lead">Röviden: csak annyi adatot kérek, amennyi feltétlenül kell, nem adom el senkinek, és bármikor kérheted a törlését.</p>
+  <div class="meta">Hatályos: 2026. november 24-től</div>
+
+  <h2>1. Ki kezeli az adataidat?</h2>
+  <p><b>Adatkezelő:</b> Szántó Sára (goneforatakoyaki)<br><b>Weboldal:</b> goneforatakoyaki.hu<br><b>E-mail:</b> <a href="mailto:goneforatakoyaki@gmail.com">goneforatakoyaki@gmail.com</a></p>
+
+  <h2>2. Hírlevél és ingyenes PDF</h2>
+  <ul>
+    <li><b>Milyen adatokat?</b> A keresztneved (nem kötelező) és az e-mail-címed.</li>
+    <li><b>Miért?</b> Hogy elküldjem az ingyenes hiragana kezdőcsomagot, és hírlevelet küldjek (japán tippek, ingyenes gyakorlólapok, új munkafüzetek, akciók).</li>
+    <li><b>Jogalap:</b> a hozzájárulásod, amit a feliratkozáskor a jelölőnégyzet bepipálásával adsz meg (GDPR 6. cikk (1) a)).</li>
+    <li><b>Meddig?</b> Amíg le nem iratkozol. Minden hírlevél alján van egy leiratkozás link, vagy írhatsz e-mailt is.</li>
+    <li><b>Ki fér hozzá?</b> A hírleveleket a <b>MailerLite</b> (UAB „MailerLite”, Litvánia, EU) rendszerével küldöm, az adataid ott tárolódnak.</li>
+  </ul>
+
+  <h2>3. Vásárlás</h2>
+  <p>A munkafüzeteket a <b>Payhip</b> rendszerén keresztül vásárolhatod meg. A fizetést a Payhip, valamint a <b>Stripe</b> vagy a <b>PayPal</b> intézi, a bankkártyaadataidhoz én nem férek hozzá. A vásárláshoz megadott adatokat (név, e-mail-cím, számlázási adatok) a számviteli és adózási kötelezettségek teljesítéséhez a jogszabályban előírt ideig megőrzöm. Ezek kezeléséről a Payhip saját adatkezelési tájékoztatója is rendelkezik.</p>
+
+  <h2>4. Kapcsolatfelvétel, órák</h2>
+  <p>Ha e-mailt írsz nekem (például órára jelentkezel), az e-mail-címedet és az üzenetedet csak a válaszadáshoz és az órák szervezéséhez használom, és a kapcsolat végén törlöm, ha nincs rá szükség.</p>
+  <p>Az órákra a <b>Cal.com</b> (Cal.com, Inc.) foglalási rendszerén keresztül jelentkezhetsz. A foglaláshoz megadott neved, e-mail-címed és üzeneted a Cal.com rendszerében tárolódik, és a Google Naptáramba kerül; az órák a <b>Google Meet</b> szolgáltatáson zajlanak. A fizetős órák díját a <b>Stripe</b> kezeli, a bankkártyaadataidhoz én nem férek hozzá.</p>
+
+  <h2>5. Tárhely és sütik</h2>
+  <p>A weboldal a <b>Netlify</b> tárhelyén fut, amely a működéshez technikai naplókat (például IP-cím) rögzíthet. Az oldal nem használ reklám- vagy követő sütiket. A beágyazott Payhip, MailerLite és Cal.com szolgáltatások saját, működéshez szükséges sütiket használhatnak.</p>
+
+  <h2>6. A jogaid</h2>
+  <p>Bármikor kérheted, hogy tájékoztassalak a rólad tárolt adatokról, kijavítsam vagy töröljem őket, korlátozzam a kezelésüket, vagy kiadjam őket neked (adathordozhatóság). A hozzájárulásodat bármikor visszavonhatod. Ehhez írj a <a href="mailto:goneforatakoyaki@gmail.com">goneforatakoyaki@gmail.com</a> címre, 30 napon belül válaszolok.</p>
+  <p>Ha úgy érzed, megsértettem a jogaidat, panaszt tehetsz a <b>Nemzeti Adatvédelmi és Információszabadság Hatóságnál</b> (NAIH, 1055 Budapest, Falk Miksa utca 9–11., naih.hu), vagy bírósághoz fordulhatsz.</p>
+</article>
+
+<footer>© 2026 goneforatakoyaki · Japán nyelvtanulás magyarul · <a href="index.html">Vissza a kezdőlapra</a></footer>
+</body>
+</html>
