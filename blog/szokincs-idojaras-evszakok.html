@@ -161,7 +161,19 @@ table.vocab td.jp small{display:block;font-size:13px;color:#7a6a5d}
 .mission{border:2px dashed #C8102E;border-radius:20px;padding:14px 18px;margin:18px 0;background:#FFF7F8}
 .mission b{color:#C8102E}
 </style>
-<script>document.addEventListener('click',e=>{const fc=e.target.closest('.fcard');if(fc){fc.classList.toggle('on');return}const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><!--/game--><style>.listen{background:linear-gradient(135deg,#FFD3DC,#FFF0C2);border-radius:22px;padding:16px 18px;margin:20px 0;border:1.5px solid #f3c6cf}.listen h3{margin:0 0 4px;color:#C8102E}.listen p{margin:0 0 10px;font-size:15px}.listen audio{width:100%}.listen details{margin-top:8px}.listen summary{cursor:pointer;font-weight:700;color:#5A3420}.listen ol{font-family:"Noto Sans JP",sans-serif;font-size:17px;line-height:1.8;margin:8px 0 0}</style><style>.anime .aa{background:#3a2a22;border-radius:14px;padding:10px 12px;margin:0 0 8px}.anime .aa b{color:#FFD3DC;display:block;margin-bottom:6px;font-size:15px}.anime .aa audio{width:100%}</style></head>
+<script>document.addEventListener('click',e=>{const fc=e.target.closest('.fcard');if(fc){fc.classList.toggle('on');return}const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><!--/game--><style>.listen{background:linear-gradient(135deg,#FFD3DC,#FFF0C2);border-radius:22px;padding:16px 18px;margin:20px 0;border:1.5px solid #f3c6cf}.listen h3{margin:0 0 4px;color:#C8102E}.listen p{margin:0 0 10px;font-size:15px}.listen audio{width:100%}.listen details{margin-top:8px}.listen summary{cursor:pointer;font-weight:700;color:#5A3420}.listen ol{font-family:"Noto Sans JP",sans-serif;font-size:17px;line-height:1.8;margin:8px 0 0}</style><style>.anime .aa{background:#3a2a22;border-radius:14px;padding:10px 12px;margin:0 0 8px}.anime .aa b{color:#FFD3DC;display:block;margin-bottom:6px;font-size:15px}.anime .aa audio{width:100%}</style><!--furi--><style>
+.gp-jp{line-height:1.9!important;margin-top:14px!important}
+.gp-jp ruby rt{font-size:.36em;font-weight:700;letter-spacing:.05em;padding-bottom:.35em}
+ruby{ruby-position:over}ruby rt{line-height:1.2;padding-bottom:.15em}
+.exs .j,.dlg .ja,.anime .ja{line-height:2.1}
+body.nofuri rt{display:none}
+.furi{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #ead9bf;border-radius:99px;padding:6px 8px 6px 14px;margin:10px 0 4px;font-size:14px;font-weight:700;color:#5A3420;cursor:pointer;user-select:none}
+.furi .sw{width:42px;height:24px;border-radius:99px;background:#8FE0C8;position:relative;transition:.2s}
+.furi .sw:after{content:"";position:absolute;top:3px;left:21px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+body.nofuri .furi .sw{background:#e2cfae}body.nofuri .furi .sw:after{left:3px}
+.furi small{font-weight:600;color:#7a6a5d}
+</style>
+<script>(function(){try{if(localStorage.getItem('nofuri')==='1')document.documentElement.classList.add('nofuri-pre')}catch(e){}document.addEventListener('DOMContentLoaded',function(){if(document.documentElement.classList.contains('nofuri-pre'))document.body.classList.add('nofuri');document.querySelectorAll('.furi').forEach(function(b){b.addEventListener('click',function(){var on=document.body.classList.toggle('nofuri');try{localStorage.setItem('nofuri',on?'1':'0')}catch(e){}})})})})();</script><!--/furi--></head>
 <body>
 <header><div class="in">
   <a class="logo" href="../index.html"><img src="../img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
@@ -172,12 +184,13 @@ table.vocab td.jp small{display:block;font-size:13px;color:#7a6a5d}
   <div class="crumb"><a href="../index.html">Kezdőlap</a> › <a href="index.html">Blog</a></div>
   <span class="tag">Szókincs · Kezdőknek</span>
   <h1>Időjárás és évszakok japánul</h1>
-  <div class="gp-badges"><span class="lv">Szókincs</span><span>N5</span><span>small talk</span></div>
+  <div class="gp-badges"><span class="lv">Szókincs</span><span>N5</span><span>small talk</span></div><!--furibtn--><div><button type="button" class="furi" aria-label="Furigana be/ki">あ Furigana (olvasat a kanjik fölött) <span class="sw"></span></button></div><!--/furibtn-->
   <p class="gp-jp"><ruby>今日<rt>きょう</rt></ruby>は <ruby>暑<rt>あつ</rt></ruby>いですね！</p>
   <div class="sum"><b class="k">RÖVIDEN</b>Japánban az időjárás a small talk királya: <b>あついですね</b> (meleg van, ugye?) és <b>さむいですね</b> (hideg van, ugye?) a két leggyakoribb beszélgetésindító. A négy évszakhoz pedig mind tartozik egy-egy japán hagyomány.</div>
   <div class="meta">Szerző: <a href="../index.html#rolam">Sára</a>, japántanár · Olvasási idő: kb. 11 perc</div>
   
 
+  
   
   
   

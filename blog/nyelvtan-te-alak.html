@@ -125,7 +125,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
 .ladder .g a{color:#C8102E}
 .ladder small{display:block;color:var(--soft);font-size:14px}
-</style><style>.listen{background:linear-gradient(135deg,#FFD3DC,#FFF0C2);border-radius:22px;padding:16px 18px;margin:20px 0;border:1.5px solid #f3c6cf}.listen h3{margin:0 0 4px;color:#C8102E}.listen p{margin:0 0 10px;font-size:15px}.listen audio{width:100%}.listen details{margin-top:8px}.listen summary{cursor:pointer;font-weight:700;color:#5A3420}.listen ol{font-family:"Noto Sans JP",sans-serif;font-size:17px;line-height:1.8;margin:8px 0 0}</style><!--game--><style>
+</style><style>.listen{background:linear-gradient(135deg,#FFD3DC,#FFF0C2);border-radius:22px;padding:16px 18px;margin:20px 0;border:1.5px solid #f3c6cf}.listen h3{margin:0 0 4px;color:#C8102E}.listen p{margin:0 0 10px;font-size:15px}.listen audio{width:100%}.listen details{margin-top:8px}.listen summary{cursor:pointer;font-weight:700;color:#5A3420}.listen ol{font-family:"Noto Sans JP",sans-serif;font-size:17px;line-height:1.8;margin:8px 0 0}</style><style>.anime .aa{background:#3a2a22;border-radius:14px;padding:10px 12px;margin:0 0 8px}.anime .aa b{color:#FFD3DC;display:block;margin-bottom:6px;font-size:15px}.anime .aa audio{width:100%}</style><!--game--><style>
 .quiz{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:18px 18px 8px;margin:18px 0}
 .quiz .q{margin:0 0 18px}.quiz .q p{font-weight:700;margin:0 0 8px}
 .quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
@@ -151,7 +151,19 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .mission{border:2px dashed #C8102E;border-radius:20px;padding:14px 18px;margin:18px 0;background:#FFF7F8}
 .mission b{color:#C8102E}
 </style>
-<script>document.addEventListener('click',e=>{const fc=e.target.closest('.fcard');if(fc){fc.classList.toggle('on');return}const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><!--/game--><style>.anime .aa{background:#3a2a22;border-radius:14px;padding:10px 12px;margin:0 0 8px}.anime .aa b{color:#FFD3DC;display:block;margin-bottom:6px;font-size:15px}.anime .aa audio{width:100%}</style></head>
+<script>document.addEventListener('click',e=>{const fc=e.target.closest('.fcard');if(fc){fc.classList.toggle('on');return}const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><!--/game--><!--furi--><style>
+.gp-jp{line-height:1.9!important;margin-top:14px!important}
+.gp-jp ruby rt{font-size:.36em;font-weight:700;letter-spacing:.05em;padding-bottom:.35em}
+ruby{ruby-position:over}ruby rt{line-height:1.2;padding-bottom:.15em}
+.exs .j,.dlg .ja,.anime .ja{line-height:2.1}
+body.nofuri rt{display:none}
+.furi{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #ead9bf;border-radius:99px;padding:6px 8px 6px 14px;margin:10px 0 4px;font-size:14px;font-weight:700;color:#5A3420;cursor:pointer;user-select:none}
+.furi .sw{width:42px;height:24px;border-radius:99px;background:#8FE0C8;position:relative;transition:.2s}
+.furi .sw:after{content:"";position:absolute;top:3px;left:21px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+body.nofuri .furi .sw{background:#e2cfae}body.nofuri .furi .sw:after{left:3px}
+.furi small{font-weight:600;color:#7a6a5d}
+</style>
+<script>(function(){try{if(localStorage.getItem('nofuri')==='1')document.documentElement.classList.add('nofuri-pre')}catch(e){}document.addEventListener('DOMContentLoaded',function(){if(document.documentElement.classList.contains('nofuri-pre'))document.body.classList.add('nofuri');document.querySelectorAll('.furi').forEach(function(b){b.addEventListener('click',function(){var on=document.body.classList.toggle('nofuri');try{localStorage.setItem('nofuri',on?'1':'0')}catch(e){}})})})})();</script><!--/furi--></head>
 <body>
 <header><div class="in">
   <a class="logo" href="../index.html"><img src="../img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
@@ -162,11 +174,12 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <div class="crumb"><a href="../index.html">Kezdőlap</a> › <a href="index.html">Blog</a></div>
   <span class="tag">Nyelvtan · N5</span>
   <h1>A japán て-alak: így képezd és így használd</h1>
-  <div class="gp-badges"><span class="lv">JLPT N5</span><span>összekötő alak</span><span>ige + て</span></div>
+  <div class="gp-badges"><span class="lv">JLPT N5</span><span>összekötő alak</span><span>ige + て</span></div><!--furibtn--><div><button type="button" class="furi" aria-label="Furigana be/ki">あ Furigana (olvasat a kanjik fölött) <span class="sw"></span></button></div><!--/furibtn-->
   <p class="gp-jp">〜て</p>
   <div class="sum"><b class="k">RÖVIDEN</b>A <b>て-alak</b> a japán ige „svájci bicskája”: ezzel kapcsolsz össze cselekvéseket („felkelek, és…”), ezzel kérsz (〜てください), és erre épül a 〜ています és még egy csomó későbbi nyelvtan. Érdemes nagyon alaposan megtanulni.</div>
   <div class="meta">Szerző: <a href="../index.html#rolam">Sára</a>, japántanár · Olvasási idő: kb. 9 perc</div>
 
+  
   
   
   
@@ -202,7 +215,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <div class="okng"><div class="ok">⭕ いって<small>いく → いって (kivétel)</small></div><div class="ng">❌ いいて</div></div>
   <div class="okng"><div class="ok">⭕ のんで<small>む → んで</small></div><div class="ng">❌ のみて<small>a ます-tő nem azonos a て-alakkal</small></div></div>
 
-                      <!--extra-->
+                        <!--extra-->
   <h2>Még több példa, élő beszédből</h2>
   <ul class="exs"><li><div class="j">あさ おきて、シャワーを あびて、でかけます。</div><div class="r">asa okite, shawaa wo abite, dekakemasu.</div><div class="h">Reggel felkelek, lezuhanyozom és elindulok.</div></li><li><div class="j">ここに すわって ください。</div><div class="r">koko ni suwatte kudasai.</div><div class="h">Üljön ide, kérem.</div></li><li><div class="j">ねえ、きいて！</div><div class="r">nee, kiite!</div><div class="h">Figyelj ide! / Hallgass meg!</div></li><li><div class="j">もう いちど いって。</div><div class="r">mou ichido itte.</div><div class="h">Mondd még egyszer.</div></li><li><div class="j">かぜを ひいて、がっこうを やすみました。</div><div class="r">kaze wo hiite, gakkou wo yasumimashita.</div><div class="h">Megfáztam, ezért kihagytam az iskolát.</div></li></ul><div class="anime"><h3>🎬 Így hallod animében és sorozatokban</h3><p class="note">Tipikus mondatok, amilyeneket japán animékben, doramákban és az utcán hallasz.</p><!--aaudio--><div class="aa"><b>🎙️ Hallgasd meg Sky hangján, ahogy egy animében!</b><audio controls preload="none" src="../audio/anime/nyelvtan-te-alak.mp3"></audio></div><!--/aaudio--><div class="ln"><em>kétségbeesve</em><br><span class="ja">たすけて！</span><small>tasukete! – Segíts! / Segítség!</small></div><div class="ln"><em>elköszönés helyett</em><br><span class="ja">まって！いかないで！</span><small>matte! ikanaide! – Várj! Ne menj el!</small></div><div class="ln"><em>bátorítás</em><br><span class="ja">がんばって！</span><small>ganbatte! – Hajrá! Tarts ki!</small></div><div class="ln"><em>kíváncsian</em><br><span class="ja">みて みて！</span><small>mite mite! – Nézd, nézd!</small></div><div class="ln"><em>gyengéden</em><br><span class="ja">ゆっくり やすんで。</span><small>yukkuri yasunde. – Pihenj nyugodtan.</small></div></div><div class="quiz"><h3>🎮 Gyors kvíz</h3><p class="score">Kattints a helyes válaszra!</p><div class="q"><p>1. かく → て-alak</p><div class="opts"><button data-ok="1">かいて</button><button data-ok="0">かって</button><button data-ok="0">かきて</button></div><div class="why">く → いて.</div></div><div class="q"><p>2. のむ → て-alak</p><div class="opts"><button data-ok="0">のみて</button><button data-ok="1">のんで</button><button data-ok="0">のって</button></div><div class="why">む → んで.</div></div><div class="q"><p>3. いく → て-alak</p><div class="opts"><button data-ok="0">いいて</button><button data-ok="0">いきて</button><button data-ok="1">いって</button></div><div class="why">Kivétel: いって.</div></div><div class="q"><p>4. Mit jelent barátnak: <span class="ja">まって！</span></p><div class="opts"><button data-ok="0">Vártam.</button><button data-ok="1">Várj!</button><button data-ok="0">Várni fogok.</button></div><div class="why">Puszta て-alak = baráti kérés.</div></div></div><p><b>🃏 Kártyázz! Gondold végig a választ, aztán kattints a kártyára.</b></p><div class="flip"><button type="button" class="fcard"><span class="f">まつ<small>て-alak?</small></span><span class="b">まって</span></button><button type="button" class="fcard"><span class="f">あそぶ<small>て-alak?</small></span><span class="b">あそんで</span></button><button type="button" class="fcard"><span class="f">およぐ<small>て-alak?</small></span><span class="b">およいで</span></button><button type="button" class="fcard"><span class="f">はなす<small>て-alak?</small></span><span class="b">はなして</span></button><button type="button" class="fcard"><span class="f">くる<small>て-alak?</small></span><span class="b">きて</span></button><button type="button" class="fcard"><span class="f">かう<small>て-alak?</small></span><span class="b">かって</span></button></div><div class="mission">🐙 <b>Napi küldetés:</b> mondd el a reggeledet egyetlen hosszú mondatban, て-alakokkal összekötve!</div>
 <!--/extra-->

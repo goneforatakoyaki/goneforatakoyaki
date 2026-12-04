@@ -125,7 +125,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
 .ladder .g a{color:#C8102E}
 .ladder small{display:block;color:var(--soft);font-size:14px}
-</style><style>.listen{background:linear-gradient(135deg,#FFD3DC,#FFF0C2);border-radius:22px;padding:16px 18px;margin:20px 0;border:1.5px solid #f3c6cf}.listen h3{margin:0 0 4px;color:#C8102E}.listen p{margin:0 0 10px;font-size:15px}.listen audio{width:100%}.listen details{margin-top:8px}.listen summary{cursor:pointer;font-weight:700;color:#5A3420}.listen ol{font-family:"Noto Sans JP",sans-serif;font-size:17px;line-height:1.8;margin:8px 0 0}</style><!--game--><style>
+</style><style>.listen{background:linear-gradient(135deg,#FFD3DC,#FFF0C2);border-radius:22px;padding:16px 18px;margin:20px 0;border:1.5px solid #f3c6cf}.listen h3{margin:0 0 4px;color:#C8102E}.listen p{margin:0 0 10px;font-size:15px}.listen audio{width:100%}.listen details{margin-top:8px}.listen summary{cursor:pointer;font-weight:700;color:#5A3420}.listen ol{font-family:"Noto Sans JP",sans-serif;font-size:17px;line-height:1.8;margin:8px 0 0}</style><style>.anime .aa{background:#3a2a22;border-radius:14px;padding:10px 12px;margin:0 0 8px}.anime .aa b{color:#FFD3DC;display:block;margin-bottom:6px;font-size:15px}.anime .aa audio{width:100%}</style><!--game--><style>
 .quiz{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:18px 18px 8px;margin:18px 0}
 .quiz .q{margin:0 0 18px}.quiz .q p{font-weight:700;margin:0 0 8px}
 .quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
@@ -151,7 +151,19 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .mission{border:2px dashed #C8102E;border-radius:20px;padding:14px 18px;margin:18px 0;background:#FFF7F8}
 .mission b{color:#C8102E}
 </style>
-<script>document.addEventListener('click',e=>{const fc=e.target.closest('.fcard');if(fc){fc.classList.toggle('on');return}const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><!--/game--><style>.anime .aa{background:#3a2a22;border-radius:14px;padding:10px 12px;margin:0 0 8px}.anime .aa b{color:#FFD3DC;display:block;margin-bottom:6px;font-size:15px}.anime .aa audio{width:100%}</style></head>
+<script>document.addEventListener('click',e=>{const fc=e.target.closest('.fcard');if(fc){fc.classList.toggle('on');return}const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><!--/game--><!--furi--><style>
+.gp-jp{line-height:1.9!important;margin-top:14px!important}
+.gp-jp ruby rt{font-size:.36em;font-weight:700;letter-spacing:.05em;padding-bottom:.35em}
+ruby{ruby-position:over}ruby rt{line-height:1.2;padding-bottom:.15em}
+.exs .j,.dlg .ja,.anime .ja{line-height:2.1}
+body.nofuri rt{display:none}
+.furi{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #ead9bf;border-radius:99px;padding:6px 8px 6px 14px;margin:10px 0 4px;font-size:14px;font-weight:700;color:#5A3420;cursor:pointer;user-select:none}
+.furi .sw{width:42px;height:24px;border-radius:99px;background:#8FE0C8;position:relative;transition:.2s}
+.furi .sw:after{content:"";position:absolute;top:3px;left:21px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+body.nofuri .furi .sw{background:#e2cfae}body.nofuri .furi .sw:after{left:3px}
+.furi small{font-weight:600;color:#7a6a5d}
+</style>
+<script>(function(){try{if(localStorage.getItem('nofuri')==='1')document.documentElement.classList.add('nofuri-pre')}catch(e){}document.addEventListener('DOMContentLoaded',function(){if(document.documentElement.classList.contains('nofuri-pre'))document.body.classList.add('nofuri');document.querySelectorAll('.furi').forEach(function(b){b.addEventListener('click',function(){var on=document.body.classList.toggle('nofuri');try{localStorage.setItem('nofuri',on?'1':'0')}catch(e){}})})})})();</script><!--/furi--></head>
 <body>
 <header><div class="in">
   <a class="logo" href="../index.html"><img src="../img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
@@ -162,11 +174,12 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <div class="crumb"><a href="../index.html">Kezdőlap</a> › <a href="index.html">Blog</a></div>
   <span class="tag">Nyelvtan · N5</span>
   <h1>Múlt idő japánul: 〜ました, 〜ませんでした, 〜でした</h1>
-  <div class="gp-badges"><span class="lv">JLPT N5</span><span>múlt idő</span><span>過去形</span></div>
+  <div class="gp-badges"><span class="lv">JLPT N5</span><span>múlt idő</span><span>過去形</span></div><!--furibtn--><div><button type="button" class="furi" aria-label="Furigana be/ki">あ Furigana (olvasat a kanjik fölött) <span class="sw"></span></button></div><!--/furibtn-->
   <p class="gp-jp">〜ました・〜でした</p>
   <div class="sum"><b class="k">RÖVIDEN</b>A japánban csak két idő van: <b>nem-múlt</b> (jelen és jövő) és <b>múlt</b>. Igéknél a <b>ます → ました</b>, főneveknél a <b>です → でした</b>, い-mellékneveknél a <b>い → かったです</b>.</div>
   <div class="meta">Szerző: <a href="../index.html#rolam">Sára</a>, japántanár · Olvasási idő: kb. 9 perc</div>
 
+  
   
   
   
@@ -189,7 +202,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <h2>Hasznos időhatározók</h2>
   <div class="scroll"><table><thead><tr><th>Japán</th><th>Magyar</th></tr></thead><tbody><tr><td class="ja">きのう</td><td>tegnap</td></tr><tr><td class="ja">おととい</td><td>tegnapelőtt</td></tr><tr><td class="ja">せんしゅう</td><td>múlt héten</td></tr><tr><td class="ja">せんげつ</td><td>múlt hónapban</td></tr><tr><td class="ja">きょねん</td><td>tavaly</td></tr><tr><td class="ja">さっき</td><td>az előbb</td></tr><tr><td class="ja">もう 〜ました</td><td>már (megtörtént)</td></tr></tbody></table></div>
 
-                  <!--extra-->
+                    <!--extra-->
   <h2>Még több példa, élő beszédből</h2>
   <ul class="exs"><li><div class="j">きのう なに した？</div><div class="r">kinou nani shita?</div><div class="h">Mit csináltál tegnap?</div></li><li><div class="j">りょこう、どうだった？– さいこうだった！</div><div class="r">ryokou, dou datta? – saikou datta!</div><div class="h">Milyen volt az út? – Fantasztikus volt!</div></li><li><div class="j">テスト、むずかしかった…</div><div class="r">tesuto, muzukashikatta…</div><div class="h">Nehéz volt a teszt…</div></li><li><div class="j">ゆうべは よく ねられませんでした。</div><div class="r">yuube wa yoku neraremasen deshita.</div><div class="h">Tegnap éjjel nem tudtam jól aludni.</div></li><li><div class="j">さっき ごはんを たべた ばかりです。</div><div class="r">sakki gohan wo tabeta bakari desu.</div><div class="h">Épp most ettem. (N4 előzetes)</div></li></ul><div class="anime"><h3>🎬 Így hallod animében és sorozatokban</h3><p class="note">Tipikus mondatok, amilyeneket japán animékben, doramákban és az utcán hallasz.</p><!--aaudio--><div class="aa"><b>🎙️ Hallgasd meg Sky hangján, ahogy egy animében!</b><audio controls preload="none" src="../audio/anime/nyelvtan-mult-ido.mp3"></audio></div><!--/aaudio--><div class="ln"><em>győzelem után</em><br><span class="ja">かった！</span><small>katta! – Nyertünk!</small></div><div class="ln"><em>megkönnyebbülten</em><br><span class="ja">よかった…</span><small>yokatta… – Hála istennek… (szó szerint: jó volt)</small></div><div class="ln"><em>bánkódva</em><br><span class="ja">ごめん、わすれた…</span><small>gomen, wasureta… – Bocs, elfelejtettem…</small></div><div class="ln"><em>álomból ébredve</em><br><span class="ja">ゆめ だったのか…</span><small>yume datta no ka… – Csak álom volt…</small></div></div><div class="quiz"><h3>🎮 Gyors kvíz</h3><p class="score">Kattints a helyes válaszra!</p><div class="q"><p>1. „Ettem.”</p><div class="opts"><button data-ok="1">たべました</button><button data-ok="0">たべます</button><button data-ok="0">たべませんでした</button></div><div class="why">ます → ました.</div></div><div class="q"><p>2. „Finom volt.”</p><div class="opts"><button data-ok="0">おいしいでした</button><button data-ok="1">おいしかったです</button></div><div class="why">い-melléknév: かったです.</div></div><div class="q"><p>3. „Esős volt.”</p><div class="opts"><button data-ok="0">あめかったです</button><button data-ok="1">あめでした</button></div><div class="why">Főnév: でした.</div></div><div class="q"><p>4. いい múltja:</p><div class="opts"><button data-ok="0">いかった</button><button data-ok="1">よかった</button></div><div class="why">Kivétel: よかった.</div></div></div><p><b>🃏 Kártyázz! Gondold végig a választ, aztán kattints a kártyára.</b></p><div class="flip"><button type="button" class="fcard"><span class="f">いく<small>múlt (udvarias)?</small></span><span class="b">いきました</span></button><button type="button" class="fcard"><span class="f">みる<small>múlt tagadás?</small></span><span class="b">みませんでした</span></button><button type="button" class="fcard"><span class="f">たのしい<small>múlt?</small></span><span class="b">たのしかったです</span></button><button type="button" class="fcard"><span class="f">しずか<small>múlt?</small></span><span class="b">しずかでした</span></button><button type="button" class="fcard"><span class="f">ある<small>múlt (baráti)?</small></span><span class="b">あった</span></button></div><div class="mission">🐙 <b>Napi küldetés:</b> írj „naplót” japánul a tegnapi napodról, legalább 5 múlt idejű mondattal!</div>
 <!--/extra-->
