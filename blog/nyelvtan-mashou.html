@@ -125,7 +125,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
 .ladder .g a{color:#C8102E}
 .ladder small{display:block;color:var(--soft);font-size:14px}
-</style><style>
+</style><!--game--><style>
 .quiz{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:18px 18px 8px;margin:18px 0}
 .quiz .q{margin:0 0 18px}.quiz .q p{font-weight:700;margin:0 0 8px}
 .quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
@@ -150,8 +150,13 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .fc .vg span small{display:block;font-family:Nunito,sans-serif;font-size:12px;color:#7a6a5d}
 .mission{border:2px dashed #C8102E;border-radius:20px;padding:14px 18px;margin:18px 0;background:#FFF7F8}
 .mission b{color:#C8102E}
+.say{border:none;background:#FFD666;border-radius:99px;width:30px;height:30px;font-size:15px;cursor:pointer;vertical-align:middle;margin-left:6px;line-height:30px;padding:0}
+.say:hover{background:#C8102E}.say.on{background:#8FE0C8}
+.anime .say{background:#5A3420}
 </style>
-<script>document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script></head>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script><script>(function(){function txt(el){const c=el.cloneNode(true);c.querySelectorAll('rt,.say,small').forEach(x=>x.remove());return c.textContent.replace(/[A-Za-z:–()（）]/g,'').trim()}
+function speak(t,b){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=.85;const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith('ja'));if(v)u.voice=v;b.classList.add('on');u.onend=()=>b.classList.remove('on');speechSynthesis.speak(u)}
+document.addEventListener('DOMContentLoaded',()=>{if(!('speechSynthesis' in window))return;speechSynthesis.getVoices();document.querySelectorAll('ul.exs li .j, .anime .ln .ja, .dlg .ja, .vocab .jp, .kc .w').forEach(el=>{const b=document.createElement('button');b.className='say';b.type='button';b.title='Meghallgatom';b.textContent='🔊';b.onclick=e=>{e.preventDefault();e.stopPropagation();speak(el.dataset.say||txt(el),b)};el.appendChild(b)})})})();</script><!--/game--></head>
 <body>
 <header><div class="in">
   <a class="logo" href="../index.html"><img src="../img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
@@ -194,7 +199,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <div class="okng"><div class="ok">⭕ いきましょう<small>ます-tő + ましょう</small></div><div class="ng">❌ いくましょう<small>a szótári alak után nem állhat</small></div></div>
   <div class="okng"><div class="ok">⭕ いっしょに いきませんか？<small>meghívásnál</small></div><div class="ng">❌ いっしょに いきたいですか？<small>túl direkt, kérdőre vonósnak hat</small></div></div>
 
-        <!--extra-->
+            <!--extra-->
   <h2>Még több példa, élő beszédből</h2>
   <ul class="exs"><li><div class="j">そろそろ かえりましょう。</div><div class="r">sorosoro kaerimashou.</div><div class="h">Lassan menjünk haza.</div></li><li><div class="j">いっしょに しゃしんを とりましょう！</div><div class="r">issho ni shashin wo torimashou!</div><div class="h">Csináljunk egy közös fotót!</div></li><li><div class="j">ちょっと やすみましょうか。</div><div class="r">chotto yasumimashou ka.</div><div class="h">Tartsunk egy kis szünetet?</div></li><li><div class="j">じゃ、はじめましょう！</div><div class="r">ja, hajimemashou!</div><div class="h">Akkor kezdjük!</div></li></ul><div class="anime"><h3>🎬 Így hallod animében és sorozatokban</h3><p class="note">Tipikus mondatok, amilyeneket japán animékben, doramákban és az utcán hallasz.</p><div class="ln"><em>csapatkapitány</em><br><span class="ja">みんな、いきましょう！</span><small>minna, ikimashou! – Mindenki, gyerünk!</small></div><div class="ln"><em>barátok között</em><br><span class="ja">たべよう！</span><small>tabeyou! – Együnk! (baráti alak)</small></div><div class="ln"><em>békülés</em><br><span class="ja">もう けんかは やめよう。</span><small>mou kenka wa yameyou. – Ne veszekedjünk többet.</small></div></div><div class="quiz"><h3>🎮 Gyors kvíz</h3><p class="score">Kattints a helyes válaszra!</p><div class="q"><p>1. „Menjünk!”</p><div class="opts"><button data-ok="1">いきましょう</button><button data-ok="0">いきませんか</button><button data-ok="0">いきます</button></div><div class="why">ましょう = csináljuk!</div></div><div class="q"><p>2. „Segítsek?”</p><div class="opts"><button data-ok="0">てつだいましょう</button><button data-ok="1">てつだいましょうか</button><button data-ok="0">てつだいませんか</button></div><div class="why">ましょうか = felajánlás.</div></div><div class="q"><p>3. Baráti alakban: いきましょう →</p><div class="opts"><button data-ok="1">いこう</button><button data-ok="0">いく</button><button data-ok="0">いきよう</button></div><div class="why">Szándékos alak: いこう.</div></div></div><p><b>🃏 Kártyázz! Gondold végig a választ, aztán kattints a kártyára.</b></p><div class="flip"><details><summary>nézzük meg<small>udvariasan?</small></summary><div>みましょう</div></details><details><summary>kezdjük<small>barátnak?</small></summary><div>はじめよう</div></details><details><summary>vigyem?<small>udvariasan?</small></summary><div>もちましょうか</div></details></div><div class="mission">🐙 <b>Napi küldetés:</b> javasolj japánul 3 programot a hétvégére (〜ましょう)!</div>
 <!--/extra-->
