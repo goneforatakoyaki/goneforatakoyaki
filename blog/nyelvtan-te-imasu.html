@@ -125,7 +125,33 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
 .ladder .g a{color:#C8102E}
 .ladder small{display:block;color:var(--soft);font-size:14px}
-</style></head>
+</style><style>
+.quiz{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:18px 18px 8px;margin:18px 0}
+.quiz .q{margin:0 0 18px}.quiz .q p{font-weight:700;margin:0 0 8px}
+.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{font:inherit;font-size:16px;background:#FBF5E9;border:1.5px solid #ead9bf;border-radius:99px;padding:6px 14px;cursor:pointer;color:#2A1D17}
+.quiz button.ok{background:#8FE0C8;border-color:#3fae8c}.quiz button.ng{background:#FFD3DC;border-color:#C8102E;text-decoration:line-through}
+.quiz .why{display:none;font-size:15px;color:#5A3420;margin-top:6px}.quiz .q.done .why{display:block}
+.quiz .score{font-weight:800;color:#C8102E;margin:0 0 10px}
+.anime{background:#2A1D17;color:#FBF5E9;border-radius:20px;padding:18px 20px;margin:18px 0}
+.anime h3{color:#FFD666;margin:0 0 4px;font-size:20px}.anime .note{font-size:14px;opacity:.75;margin:0 0 10px}
+.anime .ln{border-top:1px dashed #5A3420;padding:10px 0}.anime .ln .ja{font-size:20px;color:#fff}
+.anime .ln small{display:block;color:#e7d6bd}.anime .ln em{display:inline-block;background:#C8102E;color:#fff;font-style:normal;font-size:12px;border-radius:99px;padding:1px 9px;margin-bottom:4px}
+.flip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:16px 0}
+.flip details{background:#FFD666;border-radius:16px;padding:14px;text-align:center;cursor:pointer;border-bottom:4px solid #d9b13d}
+.flip details[open]{background:#8FE0C8;border-bottom-color:#3fae8c}
+.flip summary{list-style:none;font-family:"Noto Sans JP",sans-serif;font-size:19px;font-weight:700}.flip summary::-webkit-details-marker{display:none}
+.flip summary small{display:block;font-family:Nunito,sans-serif;font-size:13px;font-weight:600;color:#5A3420}
+.flip details div{font-family:"Noto Sans JP",sans-serif;font-size:20px;margin-top:8px;color:#2A1D17}
+.fc{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:16px 18px;margin:16px 0}
+.fc h3{margin:0 0 4px;color:#C8102E}.fc .rule{background:#FBF5E9;border-radius:12px;padding:8px 12px;margin:8px 0;font-size:15px}
+.fc .vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;margin:10px 0}
+.fc .vg span{background:#FBF5E9;border-radius:10px;padding:6px 10px;font-family:"Noto Sans JP",sans-serif;font-size:16px}
+.fc .vg span small{display:block;font-family:Nunito,sans-serif;font-size:12px;color:#7a6a5d}
+.mission{border:2px dashed #C8102E;border-radius:20px;padding:14px 18px;margin:18px 0;background:#FFF7F8}
+.mission b{color:#C8102E}
+</style>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script></head>
 <body>
 <header><div class="in">
   <a class="logo" href="../index.html"><img src="../img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
@@ -166,6 +192,10 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <h2>Gyakori csapda: しる</h2>
   <div class="okng"><div class="ok">⭕ しっています / しりません<small>tudom / nem tudom</small></div><div class="ng">❌ しっていません<small>a „nem tudom” rendhagyó: しりません</small></div></div>
 
+        <!--extra-->
+  <h2>Még több példa, élő beszédből</h2>
+  <ul class="exs"><li><div class="j">いま なに してる？</div><div class="r">ima nani shiteru?</div><div class="h">Mit csinálsz most?</div></li><li><div class="j">あにが とうきょうに すんで います。</div><div class="r">ani ga toukyou ni sunde imasu.</div><div class="h">A bátyám Tokióban lakik.</div></li><li><div class="j">もう けっこん して います。</div><div class="r">mou kekkon shite imasu.</div><div class="h">Már házas vagyok.</div></li><li><div class="j">その ひと、しってる？</div><div class="r">sono hito, shitteru?</div><div class="h">Ismered azt az embert?</div></li><li><div class="j">まいにち ジムに かよって います。</div><div class="r">mainichi jimu ni kayotte imasu.</div><div class="h">Minden nap edzőterembe járok.</div></li></ul><div class="anime"><h3>🎬 Így hallod animében és sorozatokban</h3><p class="note">Tipikus mondatok, amilyeneket japán animékben, doramákban és az utcán hallasz.</p><div class="ln"><em>telefonon</em><br><span class="ja">いま どこに いる？– えきで まってる！</span><small>ima doko ni iru? – eki de matteru! – Hol vagy most? – Várok az állomáson!</small></div><div class="ln"><em>vallomás</em><br><span class="ja">ずっと すきだった… いまも すきだよ。</span><small>zutto suki datta… ima mo suki da yo. – Mindig is szerettelek… most is.</small></div><div class="ln"><em>figyelmeztetés</em><br><span class="ja">おい、きいてる？</span><small>oi, kiiteru? – Hé, figyelsz?</small></div><div class="ln"><em>tudálékosan</em><br><span class="ja">しってる よ！</span><small>shitteru yo! – Tudom ám!</small></div></div><div class="quiz"><h3>🎮 Gyors kvíz</h3><p class="score">Kattints a helyes válaszra!</p><div class="q"><p>1. „Most eszem.”</p><div class="opts"><button data-ok="1">いま たべて います</button><button data-ok="0">いま たべます</button><button data-ok="0">いま たべた</button></div><div class="why">て + います = folyamat.</div></div><div class="q"><p>2. „Tokióban lakom.”</p><div class="opts"><button data-ok="0">とうきょうに すみます</button><button data-ok="1">とうきょうに すんで います</button><button data-ok="0">とうきょうで すんで います</button></div><div class="why">Állapot: すんで います.</div></div><div class="q"><p>3. Baráti rövidítés: たべて いる →</p><div class="opts"><button data-ok="1">たべてる</button><button data-ok="0">たべいる</button><button data-ok="0">たべる</button></div><div class="why">A い kiesik: たべてる.</div></div></div><p><b>🃏 Kártyázz! Gondold végig a választ, aztán kattints a kártyára.</b></p><div class="flip"><details><summary>éppen olvas<small>japánul?</small></summary><div>よんで います</div></details><details><summary>ismeri<small>japánul?</small></summary><div>しって います</div></details><details><summary>nem tudom<small>japánul?</small></summary><div>しりません (!)</div></details><details><summary>esik az eső<small>japánul?</small></summary><div>あめが ふって います</div></details></div><div class="mission">🐙 <b>Napi küldetés:</b> írd le, mit csinál most 3 ember körülötted (〜て います)!</div>
+<!--/extra-->
   <h2>Gyakorló feladat</h2>
   <p>Fordítsd le japánra!</p>
   <ol class="ex">

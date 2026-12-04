@@ -125,7 +125,33 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
 .ladder .g a{color:#C8102E}
 .ladder small{display:block;color:var(--soft);font-size:14px}
-</style></head>
+</style><style>
+.quiz{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:18px 18px 8px;margin:18px 0}
+.quiz .q{margin:0 0 18px}.quiz .q p{font-weight:700;margin:0 0 8px}
+.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{font:inherit;font-size:16px;background:#FBF5E9;border:1.5px solid #ead9bf;border-radius:99px;padding:6px 14px;cursor:pointer;color:#2A1D17}
+.quiz button.ok{background:#8FE0C8;border-color:#3fae8c}.quiz button.ng{background:#FFD3DC;border-color:#C8102E;text-decoration:line-through}
+.quiz .why{display:none;font-size:15px;color:#5A3420;margin-top:6px}.quiz .q.done .why{display:block}
+.quiz .score{font-weight:800;color:#C8102E;margin:0 0 10px}
+.anime{background:#2A1D17;color:#FBF5E9;border-radius:20px;padding:18px 20px;margin:18px 0}
+.anime h3{color:#FFD666;margin:0 0 4px;font-size:20px}.anime .note{font-size:14px;opacity:.75;margin:0 0 10px}
+.anime .ln{border-top:1px dashed #5A3420;padding:10px 0}.anime .ln .ja{font-size:20px;color:#fff}
+.anime .ln small{display:block;color:#e7d6bd}.anime .ln em{display:inline-block;background:#C8102E;color:#fff;font-style:normal;font-size:12px;border-radius:99px;padding:1px 9px;margin-bottom:4px}
+.flip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:16px 0}
+.flip details{background:#FFD666;border-radius:16px;padding:14px;text-align:center;cursor:pointer;border-bottom:4px solid #d9b13d}
+.flip details[open]{background:#8FE0C8;border-bottom-color:#3fae8c}
+.flip summary{list-style:none;font-family:"Noto Sans JP",sans-serif;font-size:19px;font-weight:700}.flip summary::-webkit-details-marker{display:none}
+.flip summary small{display:block;font-family:Nunito,sans-serif;font-size:13px;font-weight:600;color:#5A3420}
+.flip details div{font-family:"Noto Sans JP",sans-serif;font-size:20px;margin-top:8px;color:#2A1D17}
+.fc{background:#fff;border:1.5px solid #ead9bf;border-bottom:5px solid #e2cfae;border-radius:20px;padding:16px 18px;margin:16px 0}
+.fc h3{margin:0 0 4px;color:#C8102E}.fc .rule{background:#FBF5E9;border-radius:12px;padding:8px 12px;margin:8px 0;font-size:15px}
+.fc .vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;margin:10px 0}
+.fc .vg span{background:#FBF5E9;border-radius:10px;padding:6px 10px;font-family:"Noto Sans JP",sans-serif;font-size:16px}
+.fc .vg span small{display:block;font-family:Nunito,sans-serif;font-size:12px;color:#7a6a5d}
+.mission{border:2px dashed #C8102E;border-radius:20px;padding:14px 18px;margin:18px 0;background:#FFF7F8}
+.mission b{color:#C8102E}
+</style>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('.quiz button');if(!b)return;const q=b.closest('.q');if(q.classList.contains('done'))return;q.classList.add('done');const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'ng');if(!ok)q.querySelector('button[data-ok="1"]').classList.add('ok');q.dataset.r=ok?1:0;const z=b.closest('.quiz');const d=z.querySelectorAll('.q.done');if(d.length===z.querySelectorAll('.q').length){const s=[...d].filter(x=>x.dataset.r==='1').length;z.querySelector('.score').textContent=s+' / '+d.length+(s===d.length?' 🎉 Hibátlan!':s>=d.length/2?' 🙂 Szép munka!':' 🐙 Nézd át még egyszer!')}});</script></head>
 <body>
 <header><div class="in">
   <a class="logo" href="../index.html"><img src="../img/takoyaki.png" alt="" width="44" height="44" style="width:44px;height:44px;flex:none">goneforatakoyaki</a>
@@ -160,6 +186,10 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <h2>Hogyan fordítsd?</h2>
   <p>Japánról magyarra: keresd meg a főnevet (a „leírás” utáni szót), és kezdd azzal: <span class="ja">[きのう かった] ほん</span> → <b>a könyv</b>, amit tegnap vettem.</p>
 
+      <!--extra-->
+  <h2>Még több példa, élő beszédből</h2>
+  <ul class="exs"><li><div class="j">きのう いった レストラン、おいしかったね。</div><div class="r">kinou itta resutoran, oishikatta ne.</div><div class="h">Finom volt az étterem, ahol tegnap voltunk, ugye?</div></li><li><div class="j">にほんごを おしえて いる せんせいは サラさんです。</div><div class="r">nihongo wo oshiete iru sensei wa Sara-san desu.</div><div class="h">A tanár, aki japánt tanít, Sára.</div></li><li><div class="j">これは わたしが いちばん すきな アニメです。</div><div class="r">kore wa watashi ga ichiban suki na anime desu.</div><div class="h">Ez az az anime, amit a legjobban szeretek.</div></li><li><div class="j">ねこが ねて いる へやに はいらないで。</div><div class="r">neko ga nete iru heya ni hairanaide.</div><div class="h">Ne menj be abba a szobába, ahol a macska alszik.</div></li></ul><div class="anime"><h3>🎬 Így hallod animében és sorozatokban</h3><p class="note">Tipikus mondatok, amilyeneket japán animékben, doramákban és az utcán hallasz.</p><div class="ln"><em>emlékezve</em><br><span class="ja">あの ひ みた ゆうやけを わすれない。</span><small>ano hi mita yuuyake wo wasurenai. – Nem felejtem el a naplementét, amit aznap láttunk.</small></div><div class="ln"><em>kihívás</em><br><span class="ja">おれが まもりたい ものは… みんなだ！</span><small>ore ga mamoritai mono wa… minna da! – Amit meg akarok védeni… az mindenki!</small></div><div class="ln"><em>rejtélyesen</em><br><span class="ja">きみが さがして いる ものは ここに ある。</span><small>kimi ga sagashite iru mono wa koko ni aru. – Amit keresel, itt van.</small></div></div><div class="quiz"><h3>🎮 Gyors kvíz</h3><p class="score">Kattints a helyes válaszra!</p><div class="q"><p>1. „a könyv, amit olvasok”</p><div class="opts"><button data-ok="1">よんで いる ほん</button><button data-ok="0">ほん よんで いる</button><button data-ok="0">よみます ほん</button></div><div class="why">Rövid alak + főnév.</div></div><div class="q"><p>2. „a torta, amit tegnap ettem”</p><div class="opts"><button data-ok="1">きのう たべた ケーキ</button><button data-ok="0">ケーキ きのう たべた</button></div><div class="why">Leírás a főnév előtt.</div></div><div class="q"><p>3. Melyik partikula nem állhat a mellékmondatban az alanynál?</p><div class="opts"><button data-ok="0">が</button><button data-ok="0">の</button><button data-ok="1">は</button></div><div class="why">A は itt nem állhat.</div></div></div><p><b>🃏 Kártyázz! Gondold végig a választ, aztán kattints a kártyára.</b></p><div class="flip"><details><summary>az ember, aki ott áll<small>japánul?</small></summary><div>あそこに たって いる ひと</div></details><details><summary>a film, amit láttam<small>japánul?</small></summary><div>わたしが みた えいが</div></details><details><summary>a hely, ahova menni akarok<small>japánul?</small></summary><div>いきたい ところ</div></details></div><div class="mission">🐙 <b>Napi küldetés:</b> írd le 3 kedvenc dolgodat ilyen mondattal: わたしが すきな 〜は 〜です!</div>
+<!--/extra-->
   <h2>Szintről szintre</h2>
   <div class="ladder"><div class="row"><span class="lv">N5</span><div><span class="g"><a href="nyelvtan-melleknevek.html">melléknév + főnév</a></span><small>おいしい ケーキ</small></div></div><div class="row cur"><span class="lv">N5</span><div><span class="g">ige + főnév</span><small>„a torta, amit ettem” · <b>ez a cikk</b></small></div></div><div class="row"><span class="lv">N4</span><div><span class="g">〜という + főnév</span><small>„… nevű / az, hogy…” · <i>hamarosan</i></small></div></div><div class="row"><span class="lv">N3</span><div><span class="g">〜ところ / 〜もの / 〜こと</span><small>absztrakt „ami” szerkezetek · <i>hamarosan</i></small></div></div></div>
   <h2>Gyakorló feladat</h2>
