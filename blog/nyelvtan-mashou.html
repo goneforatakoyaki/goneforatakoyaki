@@ -115,6 +115,16 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .okng small{display:block;font-family:Nunito,sans-serif;font-size:14px;color:var(--soft)}
 .dlg p{margin:6px 0;font-size:17px}.dlg .ja{font-size:20px}
 @media(max-width:600px){.okng{grid-template-columns:1fr}}
+
+.ladder{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;margin:14px 0 18px}
+.ladder .row{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:12px 16px;border-top:1.5px solid var(--line);background:var(--paper)}
+.ladder .row:first-child{border-top:none}
+.ladder .row.cur{background:#FFF0C2}
+.ladder .lv{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:15px;text-align:center;border-radius:99px;padding:3px 0;background:#ffd3dc;color:#2a1d17}
+.ladder .cur .lv{background:#C8102E;color:#fff}
+.ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
+.ladder .g a{color:#C8102E}
+.ladder small{display:block;color:var(--soft);font-size:14px}
 </style></head>
 <body>
 <header><div class="in">

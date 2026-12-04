@@ -115,6 +115,16 @@ ruby rt{font-size:.5em;color:var(--soft)}
 .okng small{display:block;font-family:Nunito,sans-serif;font-size:14px;color:var(--soft)}
 .dlg p{margin:6px 0;font-size:17px}.dlg .ja{font-size:20px}
 @media(max-width:600px){.okng{grid-template-columns:1fr}}
+
+.ladder{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;margin:14px 0 18px}
+.ladder .row{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:12px 16px;border-top:1.5px solid var(--line);background:var(--paper)}
+.ladder .row:first-child{border-top:none}
+.ladder .row.cur{background:#FFF0C2}
+.ladder .lv{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:15px;text-align:center;border-radius:99px;padding:3px 0;background:#ffd3dc;color:#2a1d17}
+.ladder .cur .lv{background:#C8102E;color:#fff}
+.ladder .g{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:18px}
+.ladder .g a{color:#C8102E}
+.ladder small{display:block;color:var(--soft);font-size:14px}
 </style></head>
 <body>
 <header><div class="in">
@@ -150,6 +160,13 @@ ruby rt{font-size:.5em;color:var(--soft)}
   <ul class="exs"><li><div class="j">ちょっと <b><ruby>待<rt>ま</rt></ruby>ってください</b>。</div><div class="r">chotto matte kudasai.</div><div class="h">Várjon egy kicsit, kérem.</div></li><li><div class="j">もう <ruby>一度<rt>いちど</rt></ruby> <b><ruby>言<rt>い</rt></ruby>ってください</b>。</div><div class="r">mou ichido itte kudasai.</div><div class="h">Mondja még egyszer, kérem.</div></li></ul>
   <p>Ez utóbbit érdemes kívülről tudni, Japánban sokszor fogod használni!</p>
 
+  <h2>3. Baráti kérés: csak a て-alak („lécci”)</h2>
+  <p>Barátok, család között a <span class="ja">ください</span> egyszerűen elmarad, és a puszta て-alak maga a kérés. Olyan, mint magyarul a „légyszi”, „lécci”: <b>て-alak = kérlek, csináld</b>.</p>
+  <ul class="exs"><li><div class="j">ちょっと <b><ruby>待<rt>ま</rt></ruby>って</b>！</div><div class="r">chotto matte!</div><div class="h">Várj egy kicsit! (lécci)</div></li><li><div class="j">これ、<b><ruby>見<rt>み</rt></ruby>て</b>！</div><div class="r">kore, mite!</div><div class="h">Nézd ezt!</div></li><li><div class="j"><b><ruby>手伝<rt>てつだ</rt></ruby>って</b>。</div><div class="r">tetsudatte.</div><div class="h">Segíts, lécci.</div></li></ul>
+  <p>Kedvesebbé tehető egy <span class="ja">ね</span>-vel (<span class="ja">まってね</span>), és van egy köztes, még mindig közvetlen változat is: <span class="ja">〜てくれる？</span> (<span class="ja">まってくれる？</span> – megvárnál?).</p>
+  <div class="scroll"><table><thead><tr><th>Alak</th><th>Kinek?</th><th>Példa</th></tr></thead><tbody><tr><td class="ja">〜てください</td><td>udvarias: ismeretlen, bolt, tanár</td><td>まってください</td></tr><tr><td class="ja">〜てくれる？</td><td>közvetlen, de kedves kérdés</td><td>まってくれる？</td></tr><tr><td class="ja">〜て（ね）</td><td>barát, család: „lécci”</td><td>まって！ / まってね</td></tr></tbody></table></div>
+  <div class="box"><b>Vigyázz:</b> idegennel, boltban, tanárral a puszta て-alak udvariatlannak hat. Ott maradj a <span class="ja">〜てください</span>-nál. Az udvarias és a baráti beszédről bővebben: <a href="nyelvtan-baratsagos-beszed.html">です・ます és a rövid alakok</a>.</div>
+
   <h2>Gyakori hibák</h2>
   <div class="okng"><div class="ok">⭕ いって<small>いく → いって (kivétel)</small></div><div class="ng">❌ いいて</div></div>
   <div class="okng"><div class="ok">⭕ のんで<small>む → んで</small></div><div class="ng">❌ のみて<small>a ます-tő nem azonos a て-alakkal</small></div></div>
@@ -175,7 +192,7 @@ ruby rt{font-size:.5em;color:var(--soft)}
   </ol></details>
 
   <h2>Összefoglalva</h2>
-  <ul><li>ru-igék: る → て</li><li>u-igék: う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して</li><li>する → して, くる → きて, <b>いく → いって</b></li><li>Használat: cselekvések összekötése, 〜てください, és a <a href="nyelvtan-te-imasu.html">〜ています</a></li></ul>
+  <ul><li>ru-igék: る → て</li><li>u-igék: う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して</li><li>する → して, くる → きて, <b>いく → いって</b></li><li>Használat: cselekvések összekötése, 〜てください, barátok között puszta て-alak („lécci”: まって！), és a <a href="nyelvtan-te-imasu.html">〜ています</a></li></ul>
   <p>A többi nyelvtani pontot szintenként a <a href="../nyelvtan/index.html">Nyelvtan oldalon</a> találod.</p>
   <div class="box red"><b>Elakadtál a ragozással?</b><br>Egyéni órán a te tempódban gyakoroljuk be, magyarul magyarázva.<br><a class="btn" href="https://cal.com/goneforatakoyaki/ismerkedo" target="_blank" rel="noopener">Ingyenes ismerkedő foglalása</a></div>
 </article>
